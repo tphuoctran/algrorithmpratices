@@ -22,11 +22,12 @@ The number of nodes in the tree is in the range [0, 100].
 '''
 Approach
 
+#Iterative (Breadth-First Search / Level-Order)
 use Queue, travel from right then left until go through of the tree, add each note to the queue, 
-then dequeue and assign each dequeue left and right, until queue empty
+then dequeue and assign each dequeue left and right, until queue empty 
 Space issue, if tree is big, O(n) Space, time complexity O(N) time
 
-#Use Recursion
+#Use Recursion -> DFS
  O(1) Space
  O(n) time
 base case
